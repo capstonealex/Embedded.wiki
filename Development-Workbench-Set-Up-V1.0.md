@@ -134,10 +134,9 @@ To launch Eclipse:'./eclipse &' *Note:you must be in the elipse directory (cd /E
    * `user@debian:~/Desktop$ sftp root@192.168.7.2`
    * `sftp> put testcross`
    * `sftp> bye`
-``
 2. To run ssh into the device and try and run `testcross`
 * `ssh root@192.168.7.2`
-* ./testcross
+* `./testcross`
 
 
 ## Connecting BBB to WiFi
