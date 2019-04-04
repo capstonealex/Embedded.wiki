@@ -112,13 +112,24 @@ To launch Eclipse:'./eclipse &' *Note: you must be in the eclipse directory (cd 
 2. Open a remote system explorer tab: `Window>show_view> Other` Select Remote and RSE.
 * The tab should be open within eclipse
 3. Repeat but install the other available Remote System Explorer install.
-4. Set up a new connection.
+4. Set up a new connection with the bellow settings.
 * Select Linux
 * Host name: 192.168.7.2 and Connection name: BBB
 *Files: ssh.files
 * Processes: processes.shell.linux
 * Shells: ssh.shells
+* Make user to `root` and add the default password to `temppwd`
+* You should now be able to opent the BBB file system.
+5. Copy and paste a file from host to the BBB directory
+* Copy the compiled files binaries from the project tab
+* Paste it directly into the BBB home directory
+* Launch a terminal on the BBB in eclipse by right clicking ssh Shells
+* make the file executable: `chmod a+x _nameofile_` to set executable flag our application
 
+##Allow direct executable copying onto BBB with 1 click via scp.
+2.
+3.
+4.
 
 ## Set up remote debugging.
 1.
