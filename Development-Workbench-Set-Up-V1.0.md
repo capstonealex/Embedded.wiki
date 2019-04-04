@@ -122,9 +122,23 @@ To launch Eclipse:'./eclipse &' *Note:you must be in the elipse directory (cd /E
 * Select "add new USB filter" and select the BBB (you may need to connect the BBB for it to show up in the list). Keep default settings and make sure that the new filter is ticked.
 * Safely eject and Physically disconnect the BBB from your computer
 * Start the VM and connect the BBB to the USB port. After a small delay, the BBB should show up in the guest OS. 
-* The network adapter should be changed to USB ethernet in the guest OS. In Debian this can done through Settings > Network > USB Ethernet, toggle ON button. 
+* Switch the internet connection to USB ethernet in the guest OS. In Debian this can be done through Settings > Network > USB Ethernet, toggle ON button. 
 * You should now be able to SSH into BBB using `ssh root@192.168.7.2`
-* Note: To get internet access on the guest OS, you need to switch back to wired ethernet in Debian network settings. 
+* Note: To get internet access on the guest OS, you would need to switch back to wired ethernet in Debian network settings. 
+
+
+## Cross compiling on the BBB
+1. Upload previously created and compiled for armhf architecture `testcross` to BBB.
+* `ls` into the file directory the compiled program is located.
+* Issue the following commands:
+   * `user@debian:~/Desktop$ sftp root@192.168.7.2`
+   * `sftp> put testcross`
+   * `sftp> bye`
+``
+2. To run ssh into the device and try and run `testcross`
+* `ssh root@192.168.7.2`
+* ./testcross
+
 
 ## Connecting BBB to WiFi
 Not all versions of BBB have a WiFi module.
@@ -140,6 +154,5 @@ Not all versions of BBB have a WiFi module.
 * `quit`
 * Note that the BBB Wifi IP should belong to the Wifi subnet and is different from 192.168.7.2 that is used to connect to BBB over USB. 
 
-## Cross compiling on the BBB
 
 ## Eclipse cross compilation and Remote System Explorer (RSE)
