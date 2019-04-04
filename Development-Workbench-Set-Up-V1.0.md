@@ -92,15 +92,32 @@ user@desktop:~$ ./testcross
 
 ## Install development software (Eclipse) and configure for cross-compilation.
 1. Install a web browser such as chrome
-*
-2. Download Eclipse Version (####)
-3. Con
+```
+$ sudo apt update
+$ sudo apt install -y chromium-browser
+$ chromium-browser #to launch browser
+```
+2. Download Eclipse Version (####) and follow installation instructions
+3. Configure Eclipse 
 
 
-To launch Eclipse:'./eclipse &' *Note:you must be in the elipse directory (cd /ECLIPSE_PATH) before running the launch command
+To launch Eclipse:'./eclipse &' *Note: you must be in the eclipse directory (cd /ECLIPSE_PATH) before running the launch command
 
 ## Configure Eclipse for Remote access (RSE)
-1. 
+1. Install RSE on eclipse
+* `Help -> Install New Software`
+* Select work with: `All Available Sites`
+* Search for remote system
+* Select Remote System Explorer User Actions and step through install and restart eclipse.
+2. Open a remote system explorer tab: `Window>show_view> Other` Select Remote and RSE.
+* The tab should be open within eclipse
+3. Repeat but install the other available Remote System Explorer install.
+4. Set up a new connection.
+* Select Linux
+* Host name: 192.168.7.2 and Connection name: BBB
+*Files: ssh.files
+* Processes: processes.shell.linux
+* Shells: ssh.shells
 
 
 ## Set up remote debugging.
@@ -152,6 +169,3 @@ Not all versions of BBB have a WiFi module.
 * `config <wifiname> --ipv4 manual <BBB wifi IP> 255.255.255.0 <router IP> --nameservers 8.8.8.8`
 * `quit`
 * Note that the BBB Wifi IP should belong to the Wifi subnet and is different from 192.168.7.2 that is used to connect to BBB over USB. 
-
-
-## Eclipse cross compilation and Remote System Explorer (RSE)
