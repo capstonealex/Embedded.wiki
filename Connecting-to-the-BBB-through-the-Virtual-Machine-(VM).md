@@ -1,7 +1,7 @@
 ## Setting up BBB outside VM (To be done first)
 1. Fully shutdown VirtualBox and plug the BBB in to the host computer's USB. It should show up as a USB drive. 
 2. Install the correct BBB drivers for your host OS. These can be obtained from the http://beagleboard.org/getting-started. Note: The drivers stored in the BBB USB drive maybe outdated. 
-  * If the drivers were installed correctly, you should be able to remote login to the BBB (root@192.168.7.2 or debian@192.168.7.2 with password: temppwd) using Putty (Win) or SSH (linux/mac).
+    * If the drivers were installed correctly, you should be able to remote login to the BBB (root@192.168.7.2 or debian@192.168.7.2 with password: temppwd) using Putty (Win) or SSH (linux/mac).
 
 ## Setting up VirtualBox to enable USB ethernet connection to BBB.
 1. Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
