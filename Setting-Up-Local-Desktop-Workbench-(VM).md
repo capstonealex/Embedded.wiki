@@ -1,4 +1,4 @@
-1. Install virtual box on a local machine and make an instance of Debian 9.8
+# Install virtual box on a local machine and make an instance of Debian 9.8
     *  Download virtual box: [Virtual box](www.virtualbox.org)
     *  Make a new virtual machine for a Linux Debian distribution with Memory settings:
     *  Make sure to give enough video memory(~70mb)
@@ -12,7 +12,7 @@
 
     * Once installed reboot and make sure the system boots, if you see a "No boot device" eject the install disk and try again.
 
-2. Enable Debian utilities for development.
+# Enable Debian utilities for development.
 * Guest additions.
 * On the Virtual box menu Choose “Devices”->”Insert Guest Additions CD image…”
     * If this does not automatically run then follow the below code.
@@ -26,7 +26,7 @@ root@debian:~# cd /media/cdrom
 root@debian:~# sh ./VBoxLinuxAdditions.run
 root@debian:~# reboot
 ```
-* Enable sudo
+# Enable sudo
 ```linux
 user@debian:~$ su -
 root@debian:~# apt-get install sudo
