@@ -1,4 +1,4 @@
-# Install virtual box on a local machine and make an instance of Debian 9.8
+## Install virtual box on a local machine and make an instance of Debian 9.8
     *  Download virtual box: [Virtual box](www.virtualbox.org)
     *  Make a new virtual machine for a Linux Debian distribution with Memory settings:
     *  Make sure to give enough video memory(~70mb)
