@@ -2,8 +2,8 @@
    ```apt-cache search cross-build-essential
       sudo apt install crossbuild-essential-armhf
    ``` 
-## Test installation by calling it directly: 
-* `arm-linux-gnueabihf-g++ -v`
+## Test Installation 
+* Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
 * Return should be: ```“COLLECT_GCC=arm-linux-gnueabihf-g++ …
 Thread model: posix
 gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”```
