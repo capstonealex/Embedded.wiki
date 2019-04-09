@@ -1,11 +1,12 @@
-1. Using cross-toolchain repository install armhf package
+## Using cross-toolchain repository install armhf package
    ```apt-cache search cross-build-essential
       sudo apt install crossbuild-essential-armhf
    ``` 
-2. Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
+## Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
 * Return should be: ```“COLLECT_GCC=arm-linux-gnueabihf-g++ …
 Thread model: posix
 gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”```
+
 3. Emulate armhf architecture with QEMU
 * `sudo apt install qemu-user-static`
 * Notify dpkg (package management system) that multiple architecture packages will be on the machine.
