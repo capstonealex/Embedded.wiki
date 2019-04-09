@@ -1,13 +1,3 @@
-## Hardware
-* BeagleBone black
-* Mac or windows computer (Mac prefered)
-
-## Software
-### Local
-* Linux OS: [Debian Stretch](https://www.debian.org/releases/stretch/)(
-* Virtual Environment: [Virtual Box](https://www.virtualbox.org/)
-* Eclipse IDE: 
-
 ## Create Local Desktop workbench
 1. Install virtual box on a local machine and make an instance of Debian 9.8
     *  Download virtual box: [Virtual box](www.virtualbox.org)
