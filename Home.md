@@ -11,6 +11,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
 3. Beagle Bone
    1. [Cross compiling on the BBB](https://github.com/capstonealex/Embeded/wiki/Cross-compiling-on-the-BBB)
    2. [Connecting to the BBB through the Virtual Machine (VM)](https://github.com/capstonealex/Embeded/wiki/Connecting-to-the-BBB-through-the-Virtual-Machine-(VM))
+   3. [Connecting BBB to WiFi](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-WiFi)
 
 3. Misc
    1. [Software tools](https://github.com/capstonealex/Embeded/wiki/Software-tools)
