@@ -12,7 +12,7 @@
 
     * Once installed reboot and make sure the system boots, if you see a "No boot device" eject the install disk and try again.
 
-# Enable Debian utilities for development.
+## Enable Debian utilities for development.
 * Guest additions.
 * On the Virtual box menu Choose “Devices”->”Insert Guest Additions CD image…”
     * If this does not automatically run then follow the below code.
@@ -26,7 +26,7 @@ root@debian:~# cd /media/cdrom
 root@debian:~# sh ./VBoxLinuxAdditions.run
 root@debian:~# reboot
 ```
-# Enable sudo
+## Enable sudo
 ```linux
 user@debian:~$ su -
 root@debian:~# apt-get install sudo
