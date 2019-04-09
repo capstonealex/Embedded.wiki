@@ -2,10 +2,14 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
 
 1. Specs
    1. [Hardware data sheets and resources](https://github.com/capstonealex/Embeded/wiki/Hardware-data-sheets-and-resources)
+
 2. Setting Up Host Machine
    1. [Setting Up Local Desktop Workbench (VM)](https://github.com/capstonealex/Embeded/wiki/Setting-Up-Local-Desktop-Workbench-(VM))
    2. [Virtual Box UX improvements](https://github.com/capstonealex/Embeded/wiki/Virtual-Box-UX-imporvemenrts)
    3. [Setting up cross compilation tool chain](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
    4. [Cross compiling on the BBB](https://github.com/capstonealex/Embeded/wiki/Cross-compiling-on-the-BBB)
+
+3. Misc
+   1. [Software tools](https://github.com/capstonealex/Embeded/wiki/Software-tools)
 
 
