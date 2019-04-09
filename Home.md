@@ -1,7 +1,9 @@
 Detailed documentation for the implementation of Beaglebone black hardware and a custom software platform to interface with Fourier Intelligence X2 robot.
 
-1. [Setting Up Local Desktop Workbench (VM)](https://github.com/capstonealex/Embeded/wiki/Setting-Up-Local-Desktop-Workbench-(VM))
-   1.1 adasd
-   1.
+1. Hardware Specs
+2. Setting Up Host Machine
+   1. [Setting Up Local Desktop Workbench (VM)](https://github.com/capstonealex/Embeded/wiki/Setting-Up-Local-Desktop-Workbench-(VM))
+   2. [Setting up cross compilation tool chain](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
+   3. [Cross compiling on the BBB](https://github.com/capstonealex/Embeded/wiki/Cross-compiling-on-the-BBB)
 
 
