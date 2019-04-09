@@ -13,6 +13,6 @@
 * Safely eject and Physically disconnect the BBB from your computer
 3. Start the VM and connect the BBB to the USB port. After a small delay, the BBB should show up in the guest OS. 
 * Switch the internet connection to USB ethernet in the guest OS. In Debian this can be done through Settings > Network > USB Ethernet, toggle ON button. 
-4. SSH into BBB using `ssh root@192.168.7.2`
+4. SSH into BBB using `ssh root@192.168.7.2` or debian@192.168.7.2 with password: temppwd
 * Note: To get internet access on the guest OS, you would need to switch back to wired ethernet in Debian network settings. 
 * To end session issue: `ctrl+d`
