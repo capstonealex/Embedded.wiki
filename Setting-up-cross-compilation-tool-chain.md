@@ -1,4 +1,3 @@
-## Setting up cross-compilation tool chain
 1. Using cross-toolchain repository install armhf package
    ```apt-cache search cross-build-essential
       sudo apt install crossbuild-essential-armhf
