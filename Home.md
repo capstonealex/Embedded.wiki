@@ -5,7 +5,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
 
 2. Setting Up Host Machine
    1. [Setting Up Local Desktop Workbench (VM)](https://github.com/capstonealex/Embeded/wiki/Setting-Up-Local-Desktop-Workbench-(VM))
-   2. [Virtual Box UX improvements](https://github.com/capstonealex/Embeded/wiki/Virtual-Box-UX-imporvemenrts)
+   2. [Virtual Box UX improvements](https://github.com/capstonealex/Embeded/wiki/Virtual-Box-UX-improvements)
    3. [Setting up cross compilation tool chain](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
 
 3. Beagle Bone
