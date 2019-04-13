@@ -13,7 +13,7 @@ Use one of the following. They give different level of details.
 ### Live booting from SD card
 1. Power off the BBB and insert the SD card. 
 1. Press the boot button on the BBB (near the SD card) and power it on. Pressing the boot button may not be required with the BBB we are using.
-1. The BBB will start up and boot the OS of the SD card. You can verify this by running `lsblk`. This shows all the partitions (internal and external). It shows a forward slash next to the boot partition. The SD card should be mmcblk0 and internal emmc should be mmcblk1.
+1. The BBB will start up and boot the OS off the SD card. You can verify this by running `lsblk`. This shows all the partitions (internal and external). It shows a forward slash next to the boot partition. The SD card should be mmcblk0 and internal emmc should be mmcblk1.
 
 ### Flashing the image
 1. In order to make the SD card image flashable, we need to modify some files.
