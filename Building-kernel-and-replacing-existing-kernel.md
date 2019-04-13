@@ -1,4 +1,4 @@
-The instructions here detail cross compiling debian kernels maintained by Robert Nelson (Official BBB Kernel Maintenance). His `ti-linux-kernel-dev` repo has branches with prepatched RT kernels. 
+The instructions here detail cross compiling debian kernels maintained by Robert Nelson (Official BBB Kernel Maintenance). His [ti-linux-kernel-dev](https://github.com/RobertCNelson/ti-linux-kernel-dev) repo has branches with prepatched RT kernels. 
 
 ## Overview
 1. Create a clone of Robert Nelson's ti-linux repos and checkout the appropriate kernel branch.
