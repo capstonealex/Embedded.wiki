@@ -30,4 +30,4 @@ Use one of the following. They give different level of details.
 
 ## Sources
 * https://beagleboard.org/getting-started#update
-* https://elinux.org/Beagleboard:BeagleBoneBlack_Debian#remove_root_password
+* https://elinux.org/Beagleboard:BeagleBoneBlack_Debian
