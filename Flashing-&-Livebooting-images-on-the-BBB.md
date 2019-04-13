@@ -18,4 +18,11 @@ Use one of the following. They give different level of details.
 ### Flashing the image
 1. In order to make the SD card image flashable, we need to modify some files.
 1. First, live boot using the SD card.
-2. 
+2. Open `/boot/uEnv.txt`, you may need sudo to edit the file. 
+3. Uncomment the line (remove #): `cmdline=init=/opt/scripts/tools/eMMC/init-eMMC-flasher-v3.sh`
+4. Save file and reboot BBB. You may need to press the boot button. The beagle bone will flash the image on the SD card. This can seen by the LED light cylon pattern.
+5. NOTE: Anytime this SD card is inserted while starting up BBB, it will flash the BBB. So remember to remove the SD card once done.
+
+## Additional information
+* The newer BBB images do not come with root password disabled. The default sudo password is `temppwd` and root password is `root`. Default username is `debian`.
+* Is using linux, the SSH may throw an authentication error after flashing new images/livebooting. To fix this, you have to clear the currently authorised key: `ssh-keygen -R 192.168.7.2`
