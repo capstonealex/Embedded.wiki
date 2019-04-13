@@ -1,4 +1,4 @@
-The instructions here detail cross compiling debian kernels maintained by Robert Nelson (Official BBB Kernel Maintenance). Some of the branches in his **ti-linux-kernel-dev** contain RT version
+The instructions here detail cross compiling debian kernels maintained by Robert Nelson (Official BBB Kernel Maintenance). Some of the branches in his _ti-linux-kernel-dev_ contain RT version
 
 ## Overview
 1. Create a clone of Robert Nelson's ti-linux repos and checkout the appropriate kernel branch.
