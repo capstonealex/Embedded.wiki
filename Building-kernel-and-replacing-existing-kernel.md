@@ -1,7 +1,7 @@
-The instructions here detail cross compiling debian kernels maintained by Robert Nelson. Some of the branches contain RT version
+The instructions here detail cross compiling debian kernels maintained by Robert Nelson (Official BBB Kernel Maintenance). Some of the branches in his > ti-linux-kernel-dev contain RT version
 
 ## Overview
-1. Create a clone of Robert Nelson's (Official BBB Kernel Maintenance) ti-linux repos and checkout the appropriate kernel branch.
+1. Create a clone of Robert Nelson's ti-linux repos and checkout the appropriate kernel branch.
 2. Compile kernel using either build_kernel (builds kernel files) or build_deb (builds kernel files as debian packages) scripts. 
 3. Live boot the BBB with a functioning debian image.
 4. Copy the kernel files or debian packages (generated in step 2) on the live booted BBB. 
