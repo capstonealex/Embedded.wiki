@@ -27,3 +27,7 @@ Use one of the following. They give different level of details.
 * Editing the `uEnv.txt` file (to make it flashable) does not need to done from the BBB. You can just access the SD card on the host computer and edit it there as well. 
 * The newer BBB images do not come with root password disabled. The default sudo password is `temppwd` and root password is `root`. Default username is `debian`.
 * Is using linux, the SSH may throw an authentication error after flashing new images/livebooting. To fix this, you have to clear the currently authorised key: `ssh-keygen -R 192.168.7.2`
+
+## Sources
+* https://beagleboard.org/getting-started#update
+* https://elinux.org/Beagleboard:BeagleBoneBlack_Debian#remove_root_password
