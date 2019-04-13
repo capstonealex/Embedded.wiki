@@ -7,5 +7,12 @@
 6. Flash the BBB with the modified image on the SD card.
 
 ## Building Kernel
+These steps should be done on the host PC and not the BBB as there are large file downloads and resource intense compilations. 
 1. Git clone the Robert Nelson's ti-linux-kernel-dev repo: `git clone https://github.com/RobertCNelson/ti-linux-kernel-dev.git`
-2. Git checkout the appropriate kernel branch. For these instruction the 4.14 RT kernel will be used. `git checkout ti-linux-rt-4.14.y`
+2. Git checkout the appropriate kernel branch. For these instructions, the 4.14 RT kernel will be used. `git checkout ti-linux-rt-4.14.y`
+3. The working folder should contain a `build_kernel.sh` and `build_deb.sh' script file. Either can be used to build a kernel. The latter is creates packages that are easier to deploy in a debian environment. 
+4. Run either of the scripts. It may throw an error stating that some dependencies need to be installed. Install them as prompted. Once you have the dependencies, the kernel compilation will start.
+5. A kernel configuration prompt will pop up. It can be left as default. Or you can load the kernel configuration from a properly function BBB. More research needs to be done into this.
+6. The compilation will resume. On a laptop (i5-8250U CPU, 8GB RAM) running a VM (2 cores, 2 GB RAM), it takes approximately an hour. 
+7. Once the compilation is complete, there will be sub folder called "deploy". 
+   * if
