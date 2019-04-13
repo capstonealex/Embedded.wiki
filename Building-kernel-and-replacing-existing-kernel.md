@@ -29,10 +29,13 @@ These steps should be done on the host PC and not the BBB as there are large fil
 ## Installing the kernel built with build_kernel.sh method
 1. [Live boot](https://github.com/capstonealex/Embeded/wiki/Flashing-&-Livebooting-images-on-the-BBB) the BBB using a functioning image on SD card. 
 2. Copy the zimage and 2 tar.gz files from the deploy folder on to the BBB.
-   * The zimage should be placed in the `\boot\` folder and renamed to `vmlinuz-<kernel_version>`. Remove the zimage extension from the file name. This can also be done via terminal: `sudo cp -v <kernel_version>.zImage /boot/vmlinuz-<kernel_version>`. Replace <kernel_version> with the compiled kernel version.
+   * The zimage should be placed in the `\boot\` folder and renamed to `vmlinuz-<kernel_version>`. Remove the `.zimage` extension from the file name. This can also be done via terminal: `sudo cp -v <kernel_version>.zImage /boot/vmlinuz-<kernel_version>`. Replace <kernel_version> with the compiled kernel version.
    * The device tree binaries files (dtbs) should be extracted and copied to `/boot/dtbs/` folder. 
-`sudo mkdir -p /boot/dtbs/<kernel_version>/' followed by 'sudo tar xfv <kernel_version>-dtbs.tar.gz -C /boot/dtbs/<kernel_version>/`
+`sudo mkdir -p /boot/dtbs/<kernel_version>/` followed by `sudo tar xfv <kernel_version>-dtbs.tar.gz -C /boot/dtbs/<kernel_version>/`
    * The kernel modules should be copied to `/` (i.e root) folder. `sudo tar xfv <kernel_version>-modules.tar.gz -C /`
+3. Generate initrd by running `sudo update-initramfs -ck <kernel_version>`
+4. Update `/boot/UEnv.txt` line `uname_r=<kernel_version>` with new kernel version.
+5. The SD card now has an image with the new kernel. You can now live boot or flash this image.
 
 ## Additional Information
 * If you want to go back to the old kernel. Simply edit the `/boot/uEnv.txt` file and change the line `uname_r=<kernel>` to the appropriate kernel version. Make sure you only use kernels that are installed on the system.
