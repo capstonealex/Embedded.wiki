@@ -16,7 +16,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    4. [Connecting BBB to Internet via USB Sharing](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-Internet-via-USB-Sharing)
 
 5. Building Kernels
-   1. 
+   1. a
 
 5. Real time tests
    1. [Cyclic Test](https://github.com/capstonealex/Embeded/wiki/Cyclic-Test)
