@@ -16,4 +16,4 @@ These steps should be done on the host PC and not the BBB as there are large fil
 6. The compilation will resume. On a laptop (i5-8250U CPU, 8GB RAM) running a VM (2 cores, 2 GB RAM), it takes approximately an hour. 
 7. Once the compilation is complete, there will be sub folder called "deploy". 
    * if you used the build_kernel.sh script, there will be a `4.14.108-ti-rt-r103.zimage`, `4.14.108-ti-rt-r103-dtbs.tar.gz` and `4.14.108-ti-rt-r103-module.tar.gz` files. The file names will depend on the kernel version you checked out earlier.
-  * if you used the build_deb.sh script, there will be a `linux-headers-4.14.108-ti-rt-r103_1xross_armhf.deb` , `linux-image-4.14.108-ti-rt-r103_1xross_armhf.deb` and `linux-libc-dev_1xross_armhf.deb` files. The file names will depend on the kernel version you checked out earlier.
+   * if you used the build_deb.sh script, there will be a `linux-headers-4.14.108-ti-rt-r103_1xross_armhf.deb` , `linux-image-4.14.108-ti-rt-r103_1xross_armhf.deb` and `linux-libc-dev_1xross_armhf.deb` files. The file names will depend on the kernel version you checked out earlier.
