@@ -1,0 +1,18 @@
+## Checking current OS/kernel version
+Use one of the following. They give different level of details.
+* `cat /etc/os-release`
+* `lsb_release -a`
+* `hostnamectl`
+* `uname -r` to get just kernel
+
+## Getting and flashing BBB images
+1. Get latest image from `https://beagleboard.org/latest-images`. The regular version has a GUI while the IOT version does not.
+2. Use [etcher](https://www.balena.io/etcher/) to install the image onto an SD card (4GB or greater). If using an alternate tool like UNetbootin, you may have to first extract the image.
+3. You can now either live boot of the SD card or flash the image onto the beagle bone.
+
+### Live booting from SD card
+1. Power off the BBB and insert the SD card. 
+1. Press the boot button on the BBB (near the SD card) and power it on. This step may not be required with the BBB we are using.
+1. The BBB will start up and boot the OS of the SD card. You can verify this by running `lsblk`. This shows all the partitions (internal and external). It shows a forward slash next to the boot partition. The SD card should be mmcblk0 and internal emmc should be mmcblk1.
+
+### Flashing the image
