@@ -14,7 +14,7 @@ These steps should be done on the host PC and not the BBB as there are large fil
 2. Git checkout the appropriate kernel branch. For these instructions, the 4.14 RT kernel will be used. `git checkout ti-linux-rt-4.14.y`
 3. The working folder should contain a `build_kernel.sh` and `build_deb.sh` script file. Either can be used to build a kernel. The latter is recommended as it creates packages that are easier to deploy in a debian environment. 
 4. Run either of the scripts. It may throw an error stating that some dependencies need to be installed. Install them as prompted. Once you have the dependencies, run the build script again.
-5. A kernel configuration prompt will pop up. It can be left as default. Or you can load the kernel configuration from a properly function BBB (found in the `/boot` folder of the BBB). More research needs to be done into this.
+5. A kernel configuration prompt will pop up. It can be left as default. Or you can load the kernel configuration from a properly function BBB (found in the `/boot` folder of the BBB). _More research needs to be done into configuring the kernel_.
 6. The compilation will resume. On a laptop (i5-8250U CPU, 8GB RAM) running a VM (2 cores, 2 GB RAM), it takes approximately an hour. 
 7. Once the compilation is complete, there will be sub folder called "deploy". 
    * if you used the build_kernel.sh script, there will be a `4.14.108-ti-rt-r103.zimage`, `4.14.108-ti-rt-r103-dtbs.tar.gz` and `4.14.108-ti-rt-r103-module.tar.gz` files. The file names will depend on the kernel version you checked out earlier.
