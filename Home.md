@@ -11,8 +11,12 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
 3. Beagle Bone
    1. [Connecting to the BBB through the Virtual Machine (VM)](https://github.com/capstonealex/Embeded/wiki/Connecting-to-the-BBB-through-the-Virtual-Machine-(VM))
    2. [Testing cross compiled code on the BBB](https://github.com/capstonealex/Embeded/wiki/Testing-cross-compiled-code-on-the-BBB)
+   3. [Flashing images on the BBB](https://github.com/capstonealex/Embeded/wiki/Flashing-images-on-the-BBB)
    3. [Connecting BBB to WiFi](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-WiFi)
    4. [Connecting BBB to Internet via USB Sharing](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-Internet-via-USB-Sharing)
+
+5. Building Kernels
+   1. 
 
 5. Real time tests
    1. [Cyclic Test](https://github.com/capstonealex/Embeded/wiki/Cyclic-Test)
