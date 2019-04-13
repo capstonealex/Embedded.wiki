@@ -16,7 +16,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    3. [Connecting BBB to WiFi](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-WiFi)
    4. [Connecting BBB to Internet via USB Sharing](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-Internet-via-USB-Sharing)
 
-5. Building Kernels
+5. Building Kernels for BBB
    1. [Building kernel and replacing existing kernel](https://github.com/capstonealex/Embeded/wiki/Building-kernel-and-replacing-existing-kernel)
 
 5. Real time tests
