@@ -21,3 +21,7 @@ These steps should be done on the host PC and not the BBB as there are large fil
 ## Installing the kernel built with build_deb.sh method (recommended)
 
 ## Installing the kernel built with build_kernel.sh method
+
+## Sources
+* Manual installation of kernel files (build_kernel.sh method) https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem
+* BBB Github wiki about kernel cross compilation https://github.com/beagleboard/linux/wiki
