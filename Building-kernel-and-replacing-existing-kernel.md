@@ -38,7 +38,7 @@ These steps should be done on the host PC and not the BBB as there are large fil
 5. The SD card now has an image with the new kernel. You can now live boot or flash this image.
 
 ## Additional Information
-* If you want to go back to the old kernel. Simply edit the `/boot/uEnv.txt` file and change the line `uname_r=<kernel>` to the appropriate kernel version. Make sure you only use kernels that are installed on the system.
+* If you want to go back to the old kernel. Simply edit the `/boot/uEnv.txt` file and change the line `uname_r=<kernel>` to the appropriate kernel version. Make sure you only use kernels that are installed on the system. You can check installed kernels by running `dpkg --list | grep linux-image`
 
 ## Sources
 * Manual installation of kernel files (build_kernel.sh method) https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem
