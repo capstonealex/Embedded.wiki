@@ -7,7 +7,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    1. [Setting Up Local Desktop Workbench (VM)](https://github.com/capstonealex/Embeded/wiki/Setting-Up-Local-Desktop-Workbench-(VM))
    2. [Virtual Box UX improvements](https://github.com/capstonealex/Embeded/wiki/Virtual-Box-UX-improvements)
    3. [Setting up cross compilation tool chain](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
-
+   4. [Install pre configured workbench](https://github.com/capstonealex/Embeded/wiki/Install-pre-configured-workbench)
 3. Beagle Bone
    1. [BBB default sudo and root passwords](https://github.com/capstonealex/Embeded/wiki/BBB-default-sudo-and-root-passwords)
    1. [Connecting to the BBB through the Virtual Machine (VM)](https://github.com/capstonealex/Embeded/wiki/Connecting-to-the-BBB-through-the-Virtual-Machine-(VM))
