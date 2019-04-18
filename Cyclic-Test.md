@@ -7,3 +7,7 @@ Old but useful, deprecated instructions (accessed via wayback machine) https://w
 * Extract them into a folder. 
 * Run `make all`. Run 'make NUMA=0' if you encounter errors with the former. 
 * `sudo ./cyclictest` while in the working folder will start the cyclic test.
+
+## What Cyclist test is measuring
+
+## Interpreting results (is this real time?)
