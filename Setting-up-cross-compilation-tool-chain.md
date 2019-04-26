@@ -1,14 +1,17 @@
-## Using cross-toolchain repository install armhf package
+## Installing Cross-compilation tool chain
+The cross-toolchain repository on linux can be used for crosscompilation. Specifically, the ARM hard float (armhf) package can be used for building programs for the BBB. 
+* On the guest OS, run the following command:
    ```apt-cache search cross-build-essential
       sudo apt install crossbuild-essential-armhf
    ``` 
 ## Test Installation 
 * Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
-* Return should be: ```“COLLECT_GCC=arm-linux-gnueabihf-g++ …
+* You should see the following output: ```“COLLECT_GCC=arm-linux-gnueabihf-g++ …
 Thread model: posix
 gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”```
 
 ## Emulate armhf architecture with QEMU
+The cross compiled programs cannot be run on your computer since it has machine code for the ARM architecture. However, QEMU package can be used to emulate the armhf on the guest OS in VM. To do this:
 * `sudo apt install qemu-user-static`
 * Notify dpkg (package management system) that multiple architecture packages will be on the machine.
 ```linux
@@ -20,6 +23,7 @@ armhf ”
 * Return should have several packages ending in `armhf Packages` if not try again.
 
 ## Test toolchain compiles and runs under emulator.
+To test the tool chain, create a simple hello world program and cross-compile for ARM. 
 * `nano testcross.cpp`
 ```cpp
 #include <iostream>
@@ -31,13 +35,17 @@ int main()
     return 0;
 }
 ```
-* Save the file to the desktop
-* Attempt to compile with -static to statically build the executable.
+* Compile with -static to statically build the executable.
 ```linux
 user@desktop:~$ arm-linux-gnuabihf-g++ -static testcross.cpp -o testcross
-user@desktop:~$ ./testcross
 ```
-* Return should print:`Hello, From amrhf architecture!`
+* The above code will produce an executable file called `testcross`. This will not directly run on your computer since it has ARM machine code. You should see the following error if you try: `cannot execute binary file: Exec format error`
+* Copy the testcross file on to the BBB.
+* Run the program in BBB using:
+```linux
+./testcross
+```
+* It should print:`Hello, From amrhf architecture!`
 
 ## Set up Multiarch cross-compliation with third-party libraries
 *
