@@ -16,3 +16,4 @@
 
 Will we need to manually construct the entire message?
 
+Bit stuffing: add a bit of opposite polarity after any consecutive 5 bits of the same polarity (even if there is no 6th bit of that polarity). These are automatically removed by the receiver.
