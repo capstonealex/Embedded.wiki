@@ -15,6 +15,7 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    3. [Flashing & Livebooting images on the BBB](https://github.com/capstonealex/Embeded/wiki/Flashing-%26-Livebooting-images-on-the-BBB)
    3. [Connecting BBB to WiFi](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-WiFi)
    4. [Connecting BBB to Internet via USB Sharing](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-Internet-via-USB-Sharing)
+   5. [Installing development software (Eclipse) and configuring for cross compilation](https://github.com/capstonealex/Embeded/wiki/Installing-development-software-(Eclipse)-and-configuring-for-cross-compilation)
 
 5. Building Kernels for BBB
    1. [Building kernel and replacing existing kernel](https://github.com/capstonealex/Embeded/wiki/Building-kernel-and-replacing-existing-kernel)
