@@ -24,5 +24,4 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
 
 4. Misc
    1. [Software tools](https://github.com/capstonealex/Embeded/wiki/Software-tools)
-   2. [CAN bus info](
-
+   2. [CAN bus info](https://github.com/capstonealex/Embeded/wiki/CAN-bus)
