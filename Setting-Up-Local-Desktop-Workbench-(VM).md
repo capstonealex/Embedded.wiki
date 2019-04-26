@@ -1,8 +1,8 @@
 ## Install virtual box on a local machine and make an instance of Debian 9.8
 *  Download virtual box: [Virtual box](www.virtualbox.org)
-*  Make a new virtual machine for a Linux Debian distribution with Memory settings:
+*  Make a new virtual machine for a Linux Debian distribution.
 *  Make sure to give enough video memory(~70mb)
-*  Download Debian 9.8 netinst CD image for amd64 and mount for a virtual machine.
+*  [Download Debian](https://www.debian.org/distrib/) 9.8 netinst CD image for amd64 and mount for a virtual machine.
 *  To mount follow these steps.
     * From the VBOX details window of your created Virtual Machine click the settings icon.
     * Under the storage icon, you should see Controller: IDE in the left side of the screen. Click on the Empty disk below it.
