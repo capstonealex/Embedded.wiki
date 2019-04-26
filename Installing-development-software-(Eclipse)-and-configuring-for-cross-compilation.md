@@ -1,4 +1,5 @@
 ## Installing Eclipse in Guest OS (in VM)
+Make sure you have java installed. If not follow the instructions [here.](https://java.com/en/download/help/linux_x64_install.xml)
 1. On the guest OS (in VM): Install a web browser such as chrome if there isn't one installed.
 ```
 $ sudo apt update
@@ -29,7 +30,12 @@ Name[en_US]=Eclipse
 * Note: Change the Exec path and Icon path based on your installation. 
 
 ## Setting up cross-compilation in eclipse
-4. Chapter 7: Cross-Compilation using Eclipse
+Source: Exploring BeagleBone by Derek Molloy
+1. Start eclipse, select a default workspace.
+2. File -> New -> Project. Select C++ project and click next.
+3. Name your program and select a working folder. Then select Empty project (under project type) and Cross GCC (under toolchain). 
+4. Click next until you reach the config page for Cross GCC. Set the cross compiler prefix as `arm-linux-gnueabihf-` and Cross compiler path as `/usr/bin`. Click finish.![](https://raw.githubusercontent.com/capstonealex/Embeded/master/Wiki%20Images/eclipse_crossGCCconfig.PNG)
+5. Eclipse is now setup to cross compile for the BBB. You build project by Project -> Build All and run by Run -> Run. The executable contains ARM machine code and will run only if QEMU is installed.
 
 ## Configure Eclipse for Remote access (RSE)
 1. Install RSE on eclipse
@@ -54,7 +60,7 @@ Name[en_US]=Eclipse
 * Launch a terminal on the BBB in eclipse by right clicking ssh Shells
 * make the file executable: `chmod a+x _nameofile_` to set executable flag our application
 
-##Allow direct executable copying onto BBB with 1 click via scp.
+## Allow direct executable copying onto BBB with 1 click via scp.
 1.
 
 
