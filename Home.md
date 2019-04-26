@@ -8,6 +8,8 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    2. [Virtual Box UX improvements](https://github.com/capstonealex/Embeded/wiki/Virtual-Box-UX-improvements)
    3. [Setting up cross compilation tool chain](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
    4. [Install pre configured workbench](https://github.com/capstonealex/Embeded/wiki/Install-pre-configured-workbench)
+   5. [Installing development software (Eclipse) and configuring for cross compilation](https://github.com/capstonealex/Embeded/wiki/Installing-development-software-(Eclipse)-and-configuring-for-cross-compilation)
+
 3. Beagle Bone
    1. [BBB default sudo and root passwords](https://github.com/capstonealex/Embeded/wiki/BBB-default-sudo-and-root-passwords)
    1. [Connecting to the BBB through the Virtual Machine (VM)](https://github.com/capstonealex/Embeded/wiki/Connecting-to-the-BBB-through-the-Virtual-Machine-(VM))
@@ -15,7 +17,6 @@ Detailed documentation for the implementation of Beaglebone black hardware and a
    3. [Flashing & Livebooting images on the BBB](https://github.com/capstonealex/Embeded/wiki/Flashing-%26-Livebooting-images-on-the-BBB)
    3. [Connecting BBB to WiFi](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-WiFi)
    4. [Connecting BBB to Internet via USB Sharing](https://github.com/capstonealex/Embeded/wiki/Connecting-BBB-to-Internet-via-USB-Sharing)
-   5. [Installing development software (Eclipse) and configuring for cross compilation](https://github.com/capstonealex/Embeded/wiki/Installing-development-software-(Eclipse)-and-configuring-for-cross-compilation)
 
 5. Building Kernels for BBB
    1. [Building kernel and replacing existing kernel](https://github.com/capstonealex/Embeded/wiki/Building-kernel-and-replacing-existing-kernel)
