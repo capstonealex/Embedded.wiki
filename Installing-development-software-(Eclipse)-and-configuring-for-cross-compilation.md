@@ -31,6 +31,7 @@ Name[en_US]=Eclipse
 
 ## Setting up cross-compilation in eclipse
 Source: Exploring BeagleBone by Derek Molloy
+
 Pre-requisites: ARM hard float (cross compilation) and QEMU (emulation) package installed. [See here.](https://github.com/capstonealex/Embeded/wiki/Setting-up-cross-compilation-tool-chain)
 1. Start eclipse, select a default workspace.
 2. File -> New -> Project. Select C++ project and click next.
