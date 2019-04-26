@@ -13,5 +13,6 @@
 * 1 bit Acknowledge slot
 * 1 bit Acknowledge delimiter
 * 7 bit End 
+
 Will we need to manually construct the entire message?
 
