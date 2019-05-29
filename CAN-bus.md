@@ -1,4 +1,4 @@
-* Beaglebone CAN protocol: 2.0(A and B)
+# Beaglebone CAN protocol: 2.0(A and B)
 * Total message length 44 bits + up to 64 bits 
 * Message Breakdown: 
 * 1 bit Start
@@ -19,3 +19,6 @@ Will we need to manually construct the entire message?
 Bit stuffing: add a bit of opposite polarity after any consecutive 5 bits of the same polarity (even if there is no 6th bit of that polarity). These are automatically removed by the receiver.
 
 https://www.kvaser.com/wp-content/uploads/2014/02/ck301p.pdf
+---
+# Copley doc information
+[Copley documentation](https://www.copleycontrols.com/en/products/acj-055-18)
