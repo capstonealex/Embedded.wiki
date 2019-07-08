@@ -1,4 +1,4 @@
-This Wiki is deprecated. Find new wiki at [https://embeded.readthedocs.io/en/latest/](https://embeded.readthedocs.io/en/latest/)
+# This Wiki is deprecated. Find new wiki at [https://embeded.readthedocs.io/en/latest/](https://embeded.readthedocs.io/en/latest/)
 
 Detailed documentation for the implementation of Beaglebone black hardware and a custom software platform to interface with Fourier Intelligence X2 robot.
 
