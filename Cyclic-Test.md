@@ -6,7 +6,8 @@ Old but useful, deprecated instructions (accessed via wayback machine) https://w
 * Download the rt-test files from https://mirrors.edge.kernel.org/pub/linux/utils/rt-tests/
 * Extract them into a folder. 
 * Run `make all`. Run 'make NUMA=0' if you encounter errors with the former. 
-* `sudo ./cyclictest` while in the working folder will start the cyclic test.
+* `sudo ./cyclictest -p 80` while in the working folder will start the cyclic test. `-p 80` is for priority.
+* Run a cpu stress test at same time while benchmarking. 
 
 ## What Cyclist test is measuring
 
